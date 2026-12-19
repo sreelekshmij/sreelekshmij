@@ -1,6 +1,6 @@
 # Sreelekshmi J
 
-**Full-stack software engineer** · Nearly three years at Armia Systems
+**Full-stack software engineer** with nearly three years of experience building React interfaces and Node.js APIs. My work includes integrating payments, shipping features to production and guiding junior developers.
 
 **[View my portfolio ↗](https://sreelekshmij.github.io/sreelekshmij/)** &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/sreelekshmi-j) &nbsp; · &nbsp; [Email me](mailto:sreelekshmi132001@gmail.com)
 
